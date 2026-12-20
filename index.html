@@ -2,1109 +2,1317 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#080d18">
-
-<title>Nexora Digital | GEO & AI Search Optimization Agency</title>
-
-<meta name="description" content="Nexora Digital provides Generative Engine Optimization to help businesses improve their visibility across ChatGPT, Perplexity, Gemini, Claude and AI-powered search.">
-
-<meta name="robots" content="index,follow">
-<link rel="canonical" href="https://yourdomain.com/">
-
-<meta property="og:title" content="Nexora Digital | GEO Agency">
-<meta property="og:description" content="Improve your brand visibility across AI-powered search experiences.">
-<meta property="og:type" content="website">
-<meta property="og:url" content="https://yourdomain.com/">
-<meta property="og:image" content="https://yourdomain.com/og-image.jpg">
-
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-
-<script type="application/ld+json">
-{
- "@context":"https://schema.org",
- "@type":"Organization",
- "name":"Nexora Digital",
- "url":"https://yourdomain.com/",
- "description":"Generative Engine Optimization agency focused on AI search visibility.",
- "knowsAbout":[
-  "Generative Engine Optimization",
-  "AI Search Optimization",
-  "ChatGPT",
-  "Perplexity",
-  "Google Gemini",
-  "Claude",
-  "Microsoft Copilot",
-  "Google AI Overviews"
- ]
-}
-</script>
-
-<style>
-:root{
---bg:#080d18;
---card:#111e31;
---line:rgba(170,194,225,.15);
---white:#f4f7fc;
---muted:#a5b2c6;
---mint:#79e2c1;
---blue:#8bb8ff;
---max:1160px;
-}
-
-*{box-sizing:border-box}
-
-html{
-scroll-behavior:smooth;
-scroll-padding-top:90px;
-}
-
-body{
-margin:0;
-background:var(--bg);
-color:var(--white);
-font-family:"DM Sans",sans-serif;
-line-height:1.65;
-}
-
-a{
-color:inherit;
-text-decoration:none;
-}
-
-.wrap{
-width:min(var(--max),calc(100% - 40px));
-margin:auto;
-}
-
-body:before{
-content:"";
-position:fixed;
-inset:0;
-pointer-events:none;
-z-index:-1;
-background:
-radial-gradient(ellipse at 80% 5%,rgba(65,113,163,.18),transparent 35%),
-radial-gradient(ellipse at 5% 40%,rgba(45,140,119,.10),transparent 30%);
-}
-
-header{
-position:sticky;
-top:0;
-z-index:100;
-background:rgba(8,13,24,.91);
-backdrop-filter:blur(18px);
-border-bottom:1px solid var(--line);
-}
-
-nav{
-height:76px;
-display:flex;
-align-items:center;
-justify-content:space-between;
-gap:20px;
-}
-
-.logo{
-font:800 20px Manrope,sans-serif;
-letter-spacing:1px;
-white-space:nowrap;
-}
-
-.logo span{color:var(--mint)}
-
-.navlinks{
-display:flex;
-align-items:center;
-gap:24px;
-font-size:13px;
-color:#c0cada;
-}
-
-.navlinks a:hover{color:var(--mint)}
-
-.nav-cta{
-border:1px solid rgba(121,226,193,.55);
-padding:10px 15px;
-border-radius:8px;
-font-size:12px;
-font-weight:800;
-color:var(--mint);
-white-space:nowrap;
-}
-
-h1,h2,h3{
-font-family:Manrope,sans-serif;
-}
-
-.hero{
-min-height:610px;
-padding:90px 0;
-display:grid;
-grid-template-columns:1.1fr .9fr;
-align-items:center;
-gap:45px;
-}
-
-.eyebrow,.kicker{
-color:var(--mint);
-font-size:11px;
-font-weight:800;
-letter-spacing:2px;
-text-transform:uppercase;
-}
-
-h1{
-font-size:clamp(43px,6vw,72px);
-line-height:1.08;
-letter-spacing:-3px;
-margin:20px 0;
-}
-
-.gradient{
-background:linear-gradient(100deg,#fff,#9cebd4 65%,#8bb8ff);
--webkit-background-clip:text;
-background-clip:text;
-color:transparent;
-}
-
-.hero-copy{
-color:var(--muted);
-font-size:16px;
-line-height:1.9;
-max-width:590px;
-}
-
-.buttons{
-display:flex;
-flex-wrap:wrap;
-gap:12px;
-margin-top:30px;
-}
-
-.btn{
-display:inline-flex;
-align-items:center;
-justify-content:center;
-padding:13px 19px;
-border-radius:8px;
-font-size:13px;
-font-weight:800;
-border:1px solid var(--line);
-transition:.2s;
-}
-
-.btn:hover{transform:translateY(-3px)}
-
-.btn-primary{
-background:var(--mint);
-color:#071812;
-border-color:var(--mint);
-}
-
-.btn-outline{
-background:rgba(255,255,255,.03);
-color:white;
-}
-
-.hero-art{
-position:relative;
-min-height:390px;
-display:grid;
-place-items:center;
-}
-
-.orb{
-width:330px;
-max-width:80vw;
-aspect-ratio:1;
-border-radius:50%;
-position:relative;
-border:1px solid rgba(121,226,193,.3);
-background:radial-gradient(circle at 35% 30%,rgba(121,226,193,.25),rgba(48,87,126,.13) 50%,transparent 75%);
-box-shadow:0 0 100px rgba(80,190,165,.1),inset 0 0 50px rgba(121,226,193,.1);
-}
-
-.orb:before,.orb:after{
-content:"";
-position:absolute;
-inset:15%;
-border:1px solid rgba(139,184,255,.3);
-border-radius:50%;
-transform:rotate(-35deg) scaleX(1.5);
-}
-
-.orb:after{
-inset:25%;
-transform:rotate(45deg) scaleX(1.5);
-border-color:rgba(121,226,193,.35);
-}
-
-.orb-center{
-position:absolute;
-inset:0;
-display:grid;
-place-content:center;
-text-align:center;
-}
-
-.orb-center strong{
-font:800 65px Manrope;
-color:var(--mint);
-}
-
-.orb-center span{
-font-size:10px;
-letter-spacing:3px;
-}
-
-.float-card{
-position:absolute;
-padding:12px 15px;
-background:#122139;
-border:1px solid var(--line);
-border-radius:10px;
-font-size:12px;
-box-shadow:0 12px 35px #0005;
-}
-
-.float-card b{
-display:block;
-color:var(--mint);
-}
-
-.fc1{top:40px;left:0}
-.fc2{right:0;bottom:45px}
-.fc3{right:0;top:40px}
-
-.trustline{
-border-block:1px solid var(--line);
-padding:19px 0;
-color:#91a1b8;
-font-size:11px;
-letter-spacing:1.4px;
-text-transform:uppercase;
-}
-
-.trustinner{
-display:flex;
-justify-content:space-between;
-gap:15px;
-flex-wrap:wrap;
-}
-
-section{
-padding:85px 0;
-border-bottom:1px solid rgba(170,194,225,.08);
-}
-
-.section-head{
-max-width:720px;
-margin-bottom:35px;
-}
-
-.section-title{
-font-size:clamp(30px,4vw,45px);
-line-height:1.2;
-letter-spacing:-1.6px;
-margin:12px 0;
-}
-
-.section-desc{
-font-size:15px;
-line-height:1.85;
-color:var(--muted);
-}
-
-/* AI LOGO SECTION */
-
-.ai-grid{
-display:grid;
-grid-template-columns:repeat(3,1fr);
-gap:17px;
-}
-
-.ai-card{
-display:flex;
-align-items:center;
-gap:17px;
-padding:22px;
-min-height:105px;
-border:1px solid var(--line);
-border-radius:14px;
-background:linear-gradient(145deg,#15243a,#0e192a);
-transition:.25s;
-}
-
-.ai-card:hover{
-transform:translateY(-4px);
-border-color:var(--mint);
-box-shadow:0 12px 35px rgba(0,0,0,.2);
-}
-
-.ai-logo{
-width:52px;
-height:52px;
-flex-shrink:0;
-border-radius:12px;
-background:#fff;
-display:grid;
-place-items:center;
-padding:9px;
-}
-
-.ai-logo img{
-width:100%;
-height:100%;
-object-fit:contain;
-}
-
-.ai-logo.dark{
-background:#171717;
-}
-
-.ai-logo.purple{
-background:#f6f1ff;
-}
-
-.ai-logo.blue{
-background:#eaf5ff;
-}
-
-.ai-logo.orange{
-background:#fff3e9;
-}
-
-.ai-card h3{
-font-size:15px;
-margin:0;
-}
-
-.ai-card p{
-font-size:11px;
-color:var(--muted);
-margin:4px 0 0;
-}
-
-.ai-note{
-font-size:11px;
-color:#8190a6;
-margin-top:22px;
-}
-
-/* SERVICES */
-
-.services{
-display:grid;
-grid-template-columns:repeat(3,1fr);
-gap:17px;
-}
-
-.service{
-padding:27px;
-border:1px solid var(--line);
-border-radius:14px;
-background:linear-gradient(145deg,#15243a,#0e192a);
-transition:.25s;
-}
-
-.service:hover{
-transform:translateY(-4px);
-border-color:var(--mint);
-}
-
-.service-icon{
-width:44px;
-height:44px;
-display:grid;
-place-items:center;
-border:1px solid rgba(121,226,193,.35);
-border-radius:11px;
-font-size:20px;
-color:var(--mint);
-}
-
-.service h3{
-font-size:19px;
-margin:20px 0 8px;
-}
-
-.service p{
-color:var(--muted);
-font-size:13px;
-line-height:1.8;
-margin:0;
-}
-
-/* APPROACH */
-
-.split{
-display:grid;
-grid-template-columns:1fr 1fr;
-align-items:center;
-gap:50px;
-}
-
-.tags{
-margin-top:20px;
-}
-
-.tag{
-display:inline-block;
-padding:7px 12px;
-border:1px solid var(--line);
-border-radius:30px;
-font-size:11px;
-color:#b9c8dc;
-margin:4px;
-}
-
-.feature-panel{
-padding:28px;
-border:1px solid var(--line);
-border-radius:15px;
-background:linear-gradient(145deg,#15243a,#0e192a);
-}
-
-.feature-row{
-display:flex;
-gap:15px;
-padding:16px 0;
-border-bottom:1px solid var(--line);
-}
-
-.feature-row:last-child{border:0}
-
-.check{
-color:var(--mint);
-font-weight:900;
-}
-
-.feature-row strong{
-font-size:14px;
-display:block;
-}
-
-.feature-row span{
-display:block;
-font-size:12px;
-color:var(--muted);
-margin-top:3px;
-}
-
-/* PROCESS */
-
-.process{
-display:grid;
-grid-template-columns:repeat(4,1fr);
-gap:14px;
-}
-
-.process-item{
-padding:22px 18px;
-border-top:2px solid var(--mint);
-border-radius:0 0 10px 10px;
-background:#111e31;
-}
-
-.process-item em{
-font-size:11px;
-font-style:normal;
-color:var(--mint);
-font-weight:800;
-}
-
-.process-item h3{
-font-size:17px;
-margin:12px 0 5px;
-}
-
-.process-item p{
-font-size:12px;
-color:var(--muted);
-margin:0;
-}
-
-/* PORTFOLIO */
-
-.workbox{
-padding:32px;
-display:flex;
-align-items:center;
-justify-content:space-between;
-gap:20px;
-border:1px dashed rgba(139,184,255,.4);
-border-radius:14px;
-background:#101c2e;
-}
-
-.workbox h3{
-font-size:22px;
-margin:10px 0;
-}
-
-.workbox p{
-font-size:13px;
-color:var(--muted);
-margin:0;
-}
-
-.work-tag{
-font-size:10px;
-color:var(--mint);
-border:1px solid rgba(121,226,193,.4);
-border-radius:30px;
-padding:8px 12px;
-white-space:nowrap;
-}
-
-/* CONTACT */
-
-.contactbox{
-padding:40px;
-display:flex;
-align-items:center;
-justify-content:space-between;
-gap:25px;
-border:1px solid rgba(121,226,193,.25);
-border-radius:18px;
-background:linear-gradient(110deg,#142c3b,#12223a 55%,#18243a);
-}
-
-.contactbox h2{
-font-size:clamp(27px,4vw,40px);
-line-height:1.2;
-margin:12px 0;
-}
-
-.contact-actions{
-display:flex;
-gap:10px;
-flex-wrap:wrap;
-}
-
-.whatsapp{
-background:#168d59;
-color:white;
-border-color:#168d59;
-}
-
-.telegram{
-background:#168ac3;
-color:white;
-border-color:#168ac3;
-}
-
-footer{
-padding:28px 0;
-color:#8190a6;
-font-size:12px;
-}
-
-.foot{
-display:flex;
-justify-content:space-between;
-gap:15px;
-flex-wrap:wrap;
-}
-
-.float-contact{
-position:fixed;
-right:18px;
-bottom:18px;
-z-index:50;
-display:flex;
-flex-direction:column;
-gap:10px;
-}
-
-.float-contact a{
-width:47px;
-height:47px;
-border-radius:50%;
-display:grid;
-place-items:center;
-color:white;
-font-size:18px;
-font-weight:800;
-box-shadow:0 8px 25px #0007;
-}
-
-.float-wa{background:#159b63}
-.float-tg{background:#218bc8}
-
-@media(max-width:850px){
-.hero{grid-template-columns:1fr;padding:70px 0}
-.hero-art{min-height:330px}
-.ai-grid{grid-template-columns:repeat(2,1fr)}
-.services{grid-template-columns:repeat(2,1fr)}
-.split{grid-template-columns:1fr}
-.process{grid-template-columns:repeat(2,1fr)}
-}
-
-@media(max-width:570px){
-.wrap{width:calc(100% - 30px)}
-nav{height:68px}
-.logo{font-size:17px}
-.navlinks{gap:12px;font-size:11px}
-.navlinks a:nth-child(2),
-.navlinks a:nth-child(3){display:none}
-.nav-cta{font-size:10px;padding:8px 10px}
-.hero{padding:60px 0 45px}
-h1{letter-spacing:-2px}
-.hero-copy{font-size:14px}
-.hero-art{min-height:285px}
-.orb{width:245px}
-.orb-center strong{font-size:48px}
-.float-card{font-size:10px;padding:9px 11px}
-.fc1{top:25px}
-.fc3{top:25px}
-.fc2{bottom:20px}
-.trustinner{justify-content:flex-start}
-section{padding:65px 0}
-.ai-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
-.ai-card{padding:13px 10px;gap:9px;min-height:84px}
-.ai-logo{width:35px;height:35px;padding:6px;border-radius:8px}
-.ai-card h3{font-size:11px}
-.ai-card p{font-size:9px}
-.services,.process{grid-template-columns:1fr}
-.workbox,.contactbox{display:block;padding:24px}
-.work-tag{display:inline-block;margin-top:20px}
-.contact-actions{margin-top:22px}
-.float-contact{right:12px;bottom:12px}
-.float-contact a{width:43px;height:43px}
-}
-</style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>GEOcraft | Generative Engine Optimization Agency</title>
+
+  <meta name="description" content="GEOcraft helps businesses improve their visibility across AI-powered search platforms through Generative Engine Optimization, entity optimization and AI-focused content strategies.">
+
+  <meta name="keywords" content="GEO agency, Generative Engine Optimization, AI search visibility, ChatGPT optimization, Perplexity optimization, AI visibility agency">
+
+  <meta name="author" content="GEOcraft">
+  <meta name="theme-color" content="#080d1b">
+
+  <meta property="og:title" content="GEOcraft | Get Discovered Across AI Search">
+  <meta property="og:description" content="Build your brand visibility across the next generation of AI-powered search.">
+  <meta property="og:type" content="website">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --bg: #080d1b;
+      --bg2: #0c1427;
+      --card: #111c32;
+      --blue: #5b8cff;
+      --cyan: #42d9ed;
+      --purple: #9b7cff;
+      --white: #f5f7ff;
+      --muted: #a4b0c7;
+      --border: rgba(255,255,255,.09);
+      --gradient: linear-gradient(110deg,#58a0ff,#8c76ff,#45d8e8);
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: 85px;
+    }
+
+    body {
+      background: var(--bg);
+      color: var(--white);
+      font-family: "DM Sans", sans-serif;
+      line-height: 1.7;
+      overflow-x: hidden;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    button {
+      font: inherit;
+    }
+
+    .container {
+      width: min(1160px, 90%);
+      margin: auto;
+    }
+
+    .gradient-text {
+      background: var(--gradient);
+      background-clip: text;
+      -webkit-background-clip: text;
+      color: transparent;
+    }
+
+    .section {
+      padding: 100px 0;
+    }
+
+    .section-heading {
+      max-width: 700px;
+      margin: 0 auto 55px;
+      text-align: center;
+    }
+
+    .eyebrow {
+      color: var(--cyan);
+      font-size: 12px;
+      font-weight: 800;
+      letter-spacing: 2.5px;
+      text-transform: uppercase;
+      margin-bottom: 13px;
+    }
+
+    .section-heading h2 {
+      font-family: "Space Grotesk", sans-serif;
+      font-size: clamp(30px,4vw,44px);
+      line-height: 1.2;
+      margin-bottom: 18px;
+    }
+
+    .section-heading p {
+      color: var(--muted);
+      font-size: 15px;
+    }
+
+    /* Navigation */
+
+    header {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      z-index: 1000;
+      background: rgba(8,13,27,.88);
+      backdrop-filter: blur(18px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    nav {
+      height: 76px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .logo {
+      font-family: "Space Grotesk", sans-serif;
+      font-size: 25px;
+      font-weight: 700;
+      letter-spacing: -1px;
+    }
+
+    .logo span {
+      color: var(--cyan);
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 29px;
+      list-style: none;
+    }
+
+    .nav-links a {
+      color: #c5cee0;
+      font-size: 13px;
+      transition: .3s;
+    }
+
+    .nav-links a:hover {
+      color: var(--cyan);
+    }
+
+    .nav-cta {
+      padding: 11px 19px;
+      border-radius: 8px;
+      background: var(--gradient);
+      color: #071020 !important;
+      font-weight: 800;
+    }
+
+    .menu-btn {
+      display: none;
+      background: transparent;
+      color: white;
+      border: 0;
+      font-size: 27px;
+      cursor: pointer;
+    }
+
+    /* Hero */
+
+    .hero {
+      min-height: 760px;
+      padding: 160px 0 100px;
+      display: flex;
+      align-items: center;
+      position: relative;
+      overflow: hidden;
+      background:
+        radial-gradient(ellipse at 80% 30%,rgba(77,100,255,.18),transparent 40%),
+        radial-gradient(ellipse at 15% 65%,rgba(0,208,230,.10),transparent 35%);
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.1fr .9fr;
+      gap: 60px;
+      align-items: center;
+    }
+
+    .hero-tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      padding: 8px 14px;
+      border: 1px solid rgba(86,170,255,.25);
+      background: rgba(76,135,255,.08);
+      border-radius: 30px;
+      color: #b8d7ff;
+      font-size: 12px;
+      margin-bottom: 26px;
+    }
+
+    .live-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: #40e4b3;
+      box-shadow: 0 0 12px #40e4b3;
+    }
+
+    .hero h1 {
+      font-family: "Space Grotesk", sans-serif;
+      font-size: clamp(42px,6vw,70px);
+      line-height: 1.08;
+      letter-spacing: -2.5px;
+      margin-bottom: 25px;
+    }
+
+    .hero-description {
+      max-width: 570px;
+      color: var(--muted);
+      font-size: 16px;
+      margin-bottom: 32px;
+    }
+
+    .hero-actions {
+      display: flex;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+
+    .btn {
+      display: inline-flex;
+      justify-content: center;
+      align-items: center;
+      padding: 14px 23px;
+      border-radius: 9px;
+      font-size: 14px;
+      font-weight: 700;
+      transition: .3s;
+      cursor: pointer;
+    }
+
+    .btn-primary {
+      background: var(--gradient);
+      color: #071020;
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 10px 30px rgba(79,140,255,.25);
+    }
+
+    .btn-outline {
+      border: 1px solid var(--border);
+      color: white;
+      background: rgba(255,255,255,.03);
+    }
+
+    .btn-outline:hover {
+      border-color: var(--cyan);
+      color: var(--cyan);
+    }
+
+    /* Hero visual */
+
+    .hero-visual {
+      min-height: 440px;
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .visual-glow {
+      position: absolute;
+      width: 330px;
+      height: 330px;
+      background: radial-gradient(circle,rgba(78,121,255,.25),transparent 70%);
+      filter: blur(25px);
+    }
+
+    .ai-orbit {
+      position: relative;
+      width: 320px;
+      height: 320px;
+      border: 1px solid rgba(104,158,255,.2);
+      border-radius: 50%;
+      animation: rotate 28s linear infinite;
+    }
+
+    .ai-orbit::before,
+    .ai-orbit::after {
+      content: "";
+      position: absolute;
+      border: 1px solid rgba(104,158,255,.14);
+      border-radius: 50%;
+    }
+
+    .ai-orbit::before {
+      inset: 35px;
+    }
+
+    .ai-orbit::after {
+      inset: 70px;
+    }
+
+    @keyframes rotate {
+      to { transform: rotate(360deg); }
+    }
+
+    .orbit-center {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%,-50%);
+      width: 115px;
+      height: 115px;
+      border-radius: 28px;
+      background: linear-gradient(145deg,#1a3261,#182342);
+      border: 1px solid rgba(105,170,255,.4);
+      box-shadow: 0 0 50px rgba(76,125,255,.2);
+      display: grid;
+      place-items: center;
+      font-family: "Space Grotesk";
+      font-size: 25px;
+      font-weight: 800;
+      color: var(--cyan);
+    }
+
+    .orbit-item {
+      position: absolute;
+      width: 55px;
+      height: 55px;
+      border-radius: 15px;
+      display: grid;
+      place-items: center;
+      background: #15223c;
+      border: 1px solid rgba(125,160,255,.25);
+      font-size: 13px;
+      font-weight: 800;
+      color: white;
+      box-shadow: 0 10px 30px rgba(0,0,0,.25);
+      animation: counter 28s linear infinite;
+    }
+
+    @keyframes counter {
+      to { transform: rotate(-360deg); }
+    }
+
+    .orbit-item:nth-child(1) { top: -20px; left: 130px; }
+    .orbit-item:nth-child(2) { right: -20px; top: 130px; }
+    .orbit-item:nth-child(3) { bottom: -20px; left: 130px; }
+    .orbit-item:nth-child(4) { left: -20px; top: 130px; }
+
+    /* Platforms */
+
+    .platform-strip {
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+      background: #0b1222;
+      padding: 32px 0;
+    }
+
+    .platform-title {
+      text-align: center;
+      color: var(--muted);
+      font-size: 12px;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      margin-bottom: 24px;
+    }
+
+    .platforms {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 40px;
+      flex-wrap: wrap;
+    }
+
+    .platform {
+      font-size: 15px;
+      font-weight: 700;
+      color: #c8d2e5;
+    }
+
+    .platform span {
+      color: var(--cyan);
+      margin-right: 7px;
+    }
+
+    /* Services */
+
+    .services {
+      background: linear-gradient(180deg,#080d1b,#0b1324);
+    }
+
+    .service-grid {
+      display: grid;
+      grid-template-columns: repeat(3,1fr);
+      gap: 20px;
+    }
+
+    .service-card {
+      background: linear-gradient(145deg,#111e35,#0e172a);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 30px 25px;
+      transition: .3s;
+    }
+
+    .service-card:hover {
+      transform: translateY(-6px);
+      border-color: rgba(72,180,255,.5);
+      background: #14213a;
+    }
+
+    .service-icon {
+      width: 49px;
+      height: 49px;
+      border-radius: 13px;
+      display: grid;
+      place-items: center;
+      font-size: 22px;
+      background: rgba(70,135,255,.13);
+      border: 1px solid rgba(91,150,255,.2);
+      margin-bottom: 22px;
+    }
+
+    .service-card h3 {
+      font-family: "Space Grotesk";
+      font-size: 18px;
+      margin-bottom: 12px;
+    }
+
+    .service-card p {
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    /* About */
+
+    .about-grid {
+      display: grid;
+      grid-template-columns: .9fr 1.1fr;
+      gap: 70px;
+      align-items: center;
+    }
+
+    .about-panel {
+      min-height: 390px;
+      padding: 35px;
+      border-radius: 20px;
+      border: 1px solid var(--border);
+      background:
+        radial-gradient(circle at 20% 20%,rgba(68,139,255,.2),transparent 45%),
+        linear-gradient(145deg,#14213c,#0c1427);
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      text-align: center;
+    }
+
+    .about-panel .big-text {
+      font-family: "Space Grotesk";
+      font-size: 62px;
+      font-weight: 800;
+      letter-spacing: -3px;
+    }
+
+    .about-panel p {
+      color: var(--muted);
+      font-size: 13px;
+      margin-top: 10px;
+    }
+
+    .about-content h2 {
+      font-family: "Space Grotesk";
+      font-size: clamp(30px,4vw,43px);
+      line-height: 1.2;
+      margin-bottom: 20px;
+    }
+
+    .about-content > p {
+      color: var(--muted);
+      font-size: 14px;
+      margin-bottom: 25px;
+    }
+
+    .check-list {
+      list-style: none;
+    }
+
+    .check-list li {
+      margin-bottom: 13px;
+      font-size: 14px;
+      color: #d9e1f2;
+    }
+
+    .check-list li::before {
+      content: "✓";
+      color: var(--cyan);
+      font-weight: 800;
+      margin-right: 12px;
+    }
+
+    /* Process */
+
+    .process {
+      background: #0b1324;
+    }
+
+    .process-grid {
+      display: grid;
+      grid-template-columns: repeat(4,1fr);
+      gap: 18px;
+    }
+
+    .process-card {
+      padding: 27px 20px;
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      background: rgba(255,255,255,.025);
+    }
+
+    .step-number {
+      font-family: "Space Grotesk";
+      font-size: 35px;
+      font-weight: 800;
+      color: var(--blue);
+      opacity: .85;
+      margin-bottom: 16px;
+    }
+
+    .process-card h3 {
+      font-size: 16px;
+      margin-bottom: 10px;
+    }
+
+    .process-card p {
+      color: var(--muted);
+      font-size: 12px;
+    }
+
+    /* Why us */
+
+    .why-grid {
+      display: grid;
+      grid-template-columns: repeat(3,1fr);
+      gap: 20px;
+    }
+
+    .why-card {
+      padding: 25px;
+      border-left: 2px solid var(--blue);
+      background: rgba(255,255,255,.025);
+    }
+
+    .why-card h3 {
+      font-size: 16px;
+      margin-bottom: 9px;
+    }
+
+    .why-card p {
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    /* FAQ */
+
+    .faq {
+      background: #0b1324;
+    }
+
+    .faq-list {
+      max-width: 800px;
+      margin: auto;
+    }
+
+    .faq-item {
+      border-bottom: 1px solid var(--border);
+    }
+
+    .faq-question {
+      width: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+      padding: 22px 0;
+      background: none;
+      color: white;
+      border: 0;
+      text-align: left;
+      cursor: pointer;
+      font-size: 15px;
+      font-weight: 700;
+    }
+
+    .faq-question span:last-child {
+      color: var(--cyan);
+      font-size: 22px;
+    }
+
+    .faq-answer {
+      display: none;
+      padding: 0 25px 20px 0;
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    .faq-item.active .faq-answer {
+      display: block;
+    }
+
+    /* Contact */
+
+    .contact-box {
+      padding: 65px 35px;
+      border: 1px solid rgba(96,150,255,.25);
+      border-radius: 22px;
+      text-align: center;
+      background:
+        radial-gradient(ellipse at 50% 0%,rgba(86,118,255,.18),transparent 60%),
+        #101a30;
+    }
+
+    .contact-box h2 {
+      font-family: "Space Grotesk";
+      font-size: clamp(30px,4vw,44px);
+      margin-bottom: 16px;
+    }
+
+    .contact-box p {
+      max-width: 590px;
+      margin: 0 auto 28px;
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    /* Footer */
+
+    footer {
+      padding: 45px 0 25px;
+      border-top: 1px solid var(--border);
+      background: #070b16;
+    }
+
+    .footer-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 25px;
+      flex-wrap: wrap;
+      margin-bottom: 30px;
+    }
+
+    .footer-description {
+      max-width: 440px;
+      color: var(--muted);
+      font-size: 12px;
+      margin-top: 10px;
+    }
+
+    .footer-links {
+      display: flex;
+      gap: 20px;
+      flex-wrap: wrap;
+      font-size: 12px;
+      color: var(--muted);
+    }
+
+    .footer-links a:hover {
+      color: var(--cyan);
+    }
+
+    .copyright {
+      padding-top: 20px;
+      border-top: 1px solid var(--border);
+      color: #8290aa;
+      text-align: center;
+      font-size: 11px;
+    }
+
+    /* Responsive */
+
+    @media(max-width:900px) {
+      .hero-grid,
+      .about-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .hero {
+        padding-top: 130px;
+      }
+
+      .hero-visual {
+        min-height: 360px;
+      }
+
+      .service-grid {
+        grid-template-columns: repeat(2,1fr);
+      }
+
+      .process-grid {
+        grid-template-columns: repeat(2,1fr);
+      }
+    }
+
+    @media(max-width:650px) {
+      .nav-links {
+        position: absolute;
+        top: 76px;
+        left: 0;
+        width: 100%;
+        padding: 25px 5%;
+        background: #0b1427;
+        border-bottom: 1px solid var(--border);
+        display: none;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 20px;
+      }
+
+      .nav-links.active {
+        display: flex;
+      }
+
+      .menu-btn {
+        display: block;
+      }
+
+      .nav-cta {
+        display: inline-block;
+      }
+
+      .hero {
+        min-height: auto;
+        padding: 125px 0 65px;
+      }
+
+      .hero h1 {
+        font-size: 43px;
+        letter-spacing: -1.8px;
+      }
+
+      .hero-visual {
+        min-height: 320px;
+      }
+
+      .ai-orbit {
+        width: 260px;
+        height: 260px;
+      }
+
+      .orbit-item:nth-child(1),
+      .orbit-item:nth-child(3) {
+        left: 102px;
+      }
+
+      .orbit-item:nth-child(2),
+      .orbit-item:nth-child(4) {
+        top: 102px;
+      }
+
+      .orbit-center {
+        width: 95px;
+        height: 95px;
+        font-size: 21px;
+      }
+
+      .section {
+        padding: 70px 0;
+      }
+
+      .service-grid,
+      .process-grid,
+      .why-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .platforms {
+        gap: 18px;
+      }
+
+      .platform {
+        font-size: 13px;
+      }
+
+      .contact-box {
+        padding: 45px 20px;
+      }
+
+      .footer-top {
+        align-items: flex-start;
+        flex-direction: column;
+      }
+    }
+
+    /* Scroll animation */
+
+    .reveal {
+      opacity: 0;
+      transform: translateY(20px);
+      transition: opacity .7s ease, transform .7s ease;
+    }
+
+    .reveal.show {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    @media(prefers-reduced-motion:reduce) {
+      *,*::before,*::after {
+        animation-duration: .01ms !important;
+        transition-duration: .01ms !important;
+        scroll-behavior: auto !important;
+      }
+
+      .reveal {
+        opacity: 1;
+        transform: none;
+      }
+    }
+  </style>
 </head>
 
 <body>
 
 <header>
-<nav class="wrap">
-<a class="logo" href="#home">NEXORA <span>DIGITAL.</span></a>
+  <div class="container">
+    <nav>
+      <a href="#home" class="logo">GEO<span>craft</span></a>
 
-<div class="navlinks">
-<a href="#ai-platforms">AI Platforms</a>
-<a href="#services">Services</a>
-<a href="#approach">About</a>
-<a href="#contact">Contact</a>
-</div>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#process">Our Process</a></li>
+        <li><a href="#faq">FAQ</a></li>
+        <li><a href="#contact" class="nav-cta">Get Started ↗</a></li>
+      </ul>
 
-<a class="nav-cta" href="#contact">LET'S TALK ↗</a>
-</nav>
+      <button class="menu-btn" id="menuBtn" aria-label="Toggle menu" aria-expanded="false">☰</button>
+    </nav>
+  </div>
 </header>
 
 <main>
 
 <!-- HERO -->
 
-<div class="wrap hero" id="home">
+<section class="hero" id="home">
+  <div class="container hero-grid">
 
-<div>
-<div class="eyebrow">GENERATIVE ENGINE OPTIMIZATION</div>
+    <div class="hero-content reveal">
 
-<h1>
-Be visible where
-<span class="gradient">discovery</span>
-happens.
-</h1>
+      <div class="hero-tag">
+        <span class="live-dot"></span>
+        GENERATIVE ENGINE OPTIMIZATION
+      </div>
 
-<p class="hero-copy">
-We help businesses strengthen their visibility across AI-powered discovery experiences with Generative Engine Optimization. Make your brand, expertise and content easier for AI search systems to understand and reference.
-</p>
+      <h1>
+        Get Your Brand
+        <span class="gradient-text">Discovered</span>
+        Across AI Search.
+      </h1>
 
-<div class="buttons">
-<a class="btn btn-primary" href="#contact">Start a Conversation ↗</a>
-<a class="btn btn-outline" href="#services">Explore GEO Services ↓</a>
-</div>
-</div>
+      <p class="hero-description">
+        The way people discover businesses is changing.
+        GEOcraft helps businesses build a stronger presence
+        across AI-powered search and answer platforms.
+      </p>
 
-<div class="hero-art">
-<div class="orb">
-<div class="orb-center">
-<div>
-<strong>N.</strong>
-<span>AI SEARCH VISIBILITY</span>
-</div>
-</div>
-</div>
+      <div class="hero-actions">
+        <a href="#contact" class="btn btn-primary">
+          Discuss Your GEO Strategy ↗
+        </a>
 
-<div class="float-card fc1"><b>GEO</b>AI Search Readiness</div>
-<div class="float-card fc2"><b>AI</b>Answer Engine Visibility</div>
-<div class="float-card fc3"><b>GEO</b>Entity Optimization</div>
-</div>
+        <a href="#services" class="btn btn-outline">
+          Explore Services
+        </a>
+      </div>
 
-</div>
+    </div>
 
-<div class="trustline">
-<div class="wrap trustinner">
-<span>AI Search Visibility</span>
-<span>GEO Strategy</span>
-<span>Technical Foundations</span>
-<span>Content Optimization</span>
-</div>
-</div>
+    <div class="hero-visual reveal">
 
-<!-- AI PLATFORMS WITH LOGOS -->
+      <div class="visual-glow"></div>
 
-<section id="ai-platforms">
-<div class="wrap">
+      <div class="ai-orbit">
 
-<div class="section-head">
-<div class="kicker">AI Search Ecosystem</div>
+        <div class="orbit-item">GPT</div>
+        <div class="orbit-item">AI</div>
+        <div class="orbit-item">GEM</div>
+        <div class="orbit-item">PPLX</div>
 
-<h2 class="section-title">
-AI Platforms We Optimize For
-</h2>
+        <div class="orbit-center">GEO</div>
 
-<p class="section-desc">
-We focus on improving your brand's discoverability across leading AI-powered search and answer experiences.
-</p>
-</div>
+      </div>
 
-<div class="ai-grid">
+    </div>
 
-<!-- CHATGPT -->
-<div class="ai-card">
-<div class="ai-logo dark">
-<img src="https://cdn.simpleicons.org/openai/FFFFFF"
-alt="OpenAI logo"
-loading="lazy">
-</div>
-<div>
-<h3>ChatGPT</h3>
-<p>OpenAI AI Search</p>
-</div>
-</div>
+  </div>
+</section>
 
-<!-- PERPLEXITY -->
-<div class="ai-card">
-<div class="ai-logo">
-<img src="https://cdn.simpleicons.org/perplexity/20B8CD"
-alt="Perplexity logo"
-loading="lazy">
-</div>
-<div>
-<h3>Perplexity</h3>
-<p>AI Answer Engine</p>
-</div>
-</div>
+<!-- AI PLATFORMS -->
 
-<!-- GEMINI -->
-<div class="ai-card">
-<div class="ai-logo purple">
-<img src="https://cdn.simpleicons.org/googlegemini/8E75FF"
-alt="Google Gemini logo"
-loading="lazy">
-</div>
-<div>
-<h3>Google Gemini</h3>
-<p>Google AI Assistant</p>
-</div>
-</div>
+<section class="platform-strip">
+  <div class="container">
 
-<!-- CLAUDE -->
-<div class="ai-card">
-<div class="ai-logo orange">
-<img src="https://cdn.simpleicons.org/claude/D97757"
-alt="Claude logo"
-loading="lazy">
-</div>
-<div>
-<h3>Claude</h3>
-<p>Anthropic AI Assistant</p>
-</div>
-</div>
+    <p class="platform-title">
+      Focused on AI-powered discovery platforms
+    </p>
 
-<!-- COPILOT -->
-<div class="ai-card">
-<div class="ai-logo">
-<img src="https://cdn.simpleicons.org/microsoftcopilot/FFFFFF"
-alt="Microsoft Copilot logo"
-loading="lazy">
-</div>
-<div>
-<h3>Microsoft Copilot</h3>
-<p>Microsoft AI Assistant</p>
-</div>
-</div>
+    <div class="platforms">
+      <div class="platform"><span>✦</span> ChatGPT</div>
+      <div class="platform"><span>◈</span> Perplexity</div>
+      <div class="platform"><span>✧</span> Google Gemini</div>
+      <div class="platform"><span>✳</span> Claude</div>
+      <div class="platform"><span>⊞</span> Copilot</div>
+    </div>
 
-<!-- GOOGLE AI OVERVIEWS -->
-<div class="ai-card">
-<div class="ai-logo">
-<img src="https://cdn.simpleicons.org/google/4285F4"
-alt="Google logo"
-loading="lazy">
-</div>
-<div>
-<h3>Google AI Overviews</h3>
-<p>AI-powered Google Search</p>
-</div>
-</div>
-
-</div>
-
-<p class="ai-note">
-All platform names and logos are trademarks of their respective owners. Nexora Digital is an independent GEO service provider and does not claim official affiliation or endorsement.
-</p>
-
-</div>
+  </div>
 </section>
 
 <!-- SERVICES -->
 
-<section id="services">
-<div class="wrap">
+<section class="section services" id="services">
 
-<div class="section-head">
-<div class="kicker">Our GEO Services</div>
+  <div class="container">
 
-<h2 class="section-title">
-Make Your Brand Easier for AI to Understand.
-</h2>
+    <div class="section-heading reveal">
+      <div class="eyebrow">OUR SERVICES</div>
 
-<p class="section-desc">
-Our services focus exclusively on Generative Engine Optimization and AI-powered search visibility.
-</p>
-</div>
+      <h2>
+        Build Your Brand's
+        <span class="gradient-text">AI Search Visibility</span>
+      </h2>
 
-<div class="services">
+      <p>
+        Strategic GEO services designed to help businesses
+        become more discoverable across AI-driven search experiences.
+      </p>
+    </div>
 
-<article class="service">
-<div class="service-icon">✳</div>
-<h3>AI Search Visibility</h3>
-<p>
-Evaluate and improve how clearly your brand, expertise and website can be understood across AI search experiences.
-</p>
-</article>
+    <div class="service-grid">
 
-<article class="service">
-<div class="service-icon">⌕</div>
-<h3>GEO Content Optimization</h3>
-<p>
-Improve content clarity, factual accuracy, topical depth, answer structure and source quality for AI understanding.
-</p>
-</article>
+      <article class="service-card reveal">
+        <div class="service-icon">⌕</div>
+        <h3>GEO Audit</h3>
+        <p>
+          Evaluate your website's AI search readiness,
+          content structure, technical accessibility and
+          opportunities for improvement.
+        </p>
+      </article>
 
-<article class="service">
-<div class="service-icon">⌘</div>
-<h3>Technical GEO Audit</h3>
-<p>
-Review AI crawler accessibility, structured data, page rendering, indexing signals and technical barriers.
-</p>
-</article>
+      <article class="service-card reveal">
+        <div class="service-icon">◈</div>
+        <h3>Entity Optimization</h3>
+        <p>
+          Strengthen your business identity and help search
+          systems understand your brand, services and expertise.
+        </p>
+      </article>
 
-<article class="service">
-<div class="service-icon">◎</div>
-<h3>Entity Optimization</h3>
-<p>
-Strengthen brand identity, business information, expertise signals and connections between important entities.
-</p>
-</article>
+      <article class="service-card reveal">
+        <div class="service-icon">⌘</div>
+        <h3>AI Content Optimization</h3>
+        <p>
+          Improve content clarity, structure, factual accuracy
+          and answer-focused information for AI discovery.
+        </p>
+      </article>
 
-<article class="service">
-<div class="service-icon">✧</div>
-<h3>AI Content Strategy</h3>
-<p>
-Develop useful, well-organized content that directly answers audience questions and communicates expertise.
-</p>
-</article>
+      <article class="service-card reveal">
+        <div class="service-icon">⌁</div>
+        <h3>Technical GEO</h3>
+        <p>
+          Review crawlability, rendering, structured data,
+          website accessibility and technical signals.
+        </p>
+      </article>
 
-<article class="service">
-<div class="service-icon">◈</div>
-<h3>GEO Performance Reporting</h3>
-<p>
-Monitor relevant AI search visibility indicators, document improvements and provide actionable recommendations.
-</p>
-</article>
+      <article class="service-card reveal">
+        <div class="service-icon">◎</div>
+        <h3>Brand Authority Development</h3>
+        <p>
+          Develop consistent brand information and relevant
+          third-party mentions to support brand credibility.
+        </p>
+      </article>
 
-</div>
-</div>
+      <article class="service-card reveal">
+        <div class="service-icon">◉</div>
+        <h3>AI Visibility Monitoring</h3>
+        <p>
+          Track brand mentions and test relevant prompts across
+          supported AI search platforms over time.
+        </p>
+      </article>
+
+    </div>
+
+  </div>
+
 </section>
 
-<!-- ABOUT / APPROACH -->
+<!-- ABOUT -->
 
-<section id="approach">
-<div class="wrap split">
+<section class="section" id="about">
 
-<div>
-<div class="kicker">Why Nexora Digital</div>
+  <div class="container about-grid">
 
-<h2 class="section-title">
-Clarity First. Evidence Always.
-</h2>
+    <div class="about-panel reveal">
+      <div class="big-text gradient-text">GEO</div>
+      <p>
+        GENERATIVE ENGINE OPTIMIZATION
+      </p>
+    </div>
 
-<p class="section-desc">
-Effective GEO starts with understanding your brand, expertise and audience. We identify how your content and technical setup can better support discovery in AI-powered search experiences, then prioritize practical improvements.
-</p>
+    <div class="about-content reveal">
 
-<div class="tags">
-<span class="tag">Transparent Reporting</span>
-<span class="tag">AI Search Readiness</span>
-<span class="tag">Entity Clarity</span>
-<span class="tag">Content Quality</span>
-<span class="tag">Practical GEO Strategy</span>
-</div>
-</div>
+      <div class="eyebrow">ABOUT GEOCRAFT</div>
 
-<div class="feature-panel">
+      <h2>
+        Helping Businesses Navigate the
+        <span class="gradient-text">AI Search Era.</span>
+      </h2>
 
-<div class="feature-row">
-<div class="check">✓</div>
-<div>
-<strong>Understand Your Business</strong>
-<span>Audience, services, goals and competitive landscape.</span>
-</div>
-</div>
+      <p>
+        GEOcraft is a Generative Engine Optimization agency
+        focused on helping businesses improve their discoverability
+        across AI-powered search platforms.
 
-<div class="feature-row">
-<div class="check">✓</div>
-<div>
-<strong>Identify GEO Opportunities</strong>
-<span>AI crawler access, content gaps and entity clarity.</span>
-</div>
-</div>
+        We focus on clear brand information, useful content,
+        technical accessibility and consistent online presence.
+      </p>
 
-<div class="feature-row">
-<div class="check">✓</div>
-<div>
-<strong>Optimize for AI Understanding</strong>
-<span>Clear content, structured information and stronger brand context.</span>
-</div>
-</div>
+      <ul class="check-list">
+        <li>AI Search Visibility Strategy</li>
+        <li>Entity and Brand Information Optimization</li>
+        <li>Technical GEO Audits</li>
+        <li>AI-Focused Content Improvement</li>
+        <li>Ongoing Visibility Analysis</li>
+      </ul>
 
-<div class="feature-row">
-<div class="check">✓</div>
-<div>
-<strong>Measure and Report</strong>
-<span>Document improvements, findings and next steps.</span>
-</div>
-</div>
+    </div>
 
-</div>
-</div>
+  </div>
+
 </section>
 
 <!-- PROCESS -->
 
-<section id="process">
-<div class="wrap">
+<section class="section process" id="process">
 
-<div class="section-head">
-<div class="kicker">Our Process</div>
+  <div class="container">
 
-<h2 class="section-title">
-A Practical GEO Process.
-</h2>
+    <div class="section-heading reveal">
+      <div class="eyebrow">OUR APPROACH</div>
 
-<p class="section-desc">
-From understanding your brand to implementing and measuring GEO improvements.
-</p>
-</div>
+      <h2>
+        A Clear Process for
+        <span class="gradient-text">Better AI Visibility</span>
+      </h2>
 
-<div class="process">
+      <p>
+        A structured approach to understanding,
+        optimizing and improving your brand's AI search presence.
+      </p>
+    </div>
 
-<div class="process-item">
-<em>01 / DISCOVER</em>
-<h3>Understand</h3>
-<p>Review your business, website, audience and objectives.</p>
-</div>
+    <div class="process-grid">
 
-<div class="process-item">
-<em>02 / DIAGNOSE</em>
-<h3>Audit</h3>
-<p>Evaluate technical readiness, content, entities and AI crawler access.</p>
-</div>
+      <article class="process-card reveal">
+        <div class="step-number">01</div>
+        <h3>Discover</h3>
+        <p>
+          Understand your business, audience, industry
+          and existing AI search visibility.
+        </p>
+      </article>
 
-<div class="process-item">
-<em>03 / DELIVER</em>
-<h3>Optimize</h3>
-<p>Improve content clarity, structured information and brand context.</p>
-</div>
+      <article class="process-card reveal">
+        <div class="step-number">02</div>
+        <h3>Analyze</h3>
+        <p>
+          Audit your website, entity signals,
+          content and technical foundations.
+        </p>
+      </article>
 
-<div class="process-item">
-<em>04 / IMPROVE</em>
-<h3>Measure</h3>
-<p>Monitor available visibility indicators and report progress.</p>
-</div>
+      <article class="process-card reveal">
+        <div class="step-number">03</div>
+        <h3>Optimize</h3>
+        <p>
+          Implement relevant GEO improvements
+          based on the audit findings.
+        </p>
+      </article>
 
-</div>
-</div>
+      <article class="process-card reveal">
+        <div class="step-number">04</div>
+        <h3>Monitor</h3>
+        <p>
+          Test AI visibility, review changes
+          and identify further opportunities.
+        </p>
+      </article>
+
+    </div>
+
+  </div>
+
 </section>
 
-<!-- PORTFOLIO -->
+<!-- WHY GEOCRAFT -->
 
-<section id="work">
-<div class="wrap">
+<section class="section">
 
-<div class="section-head">
-<div class="kicker">Our Portfolio</div>
+  <div class="container">
 
-<h2 class="section-title">
-Proof Over Promises.
-</h2>
+    <div class="section-heading reveal">
+      <div class="eyebrow">WHY GEOCRAFT</div>
 
-<p class="section-desc">
-We believe in transparent work, documented improvements and measurable progress.
-</p>
-</div>
+      <h2>
+        A Focused Approach to
+        <span class="gradient-text">Generative Search</span>
+      </h2>
 
-<div class="workbox">
-<div>
-<div class="kicker">Portfolio in Progress</div>
+      <p>
+        Our approach centers on the foundations that help
+        AI systems understand and discover business information.
+      </p>
+    </div>
 
-<h3>Real Projects. Clear Outcomes.</h3>
+    <div class="why-grid">
 
-<p>
-Project examples and case studies will be published here as completed work becomes available and clients approve publication.
-</p>
-</div>
+      <article class="why-card reveal">
+        <h3>GEO-Focused Strategy</h3>
+        <p>
+          Our core service is built around generative
+          engine optimization and AI search visibility.
+        </p>
+      </article>
 
-<span class="work-tag">CASE STUDIES COMING SOON</span>
-</div>
+      <article class="why-card reveal">
+        <h3>Data-Informed Decisions</h3>
+        <p>
+          We use audits and visibility checks to guide
+          practical optimization decisions.
+        </p>
+      </article>
 
-</div>
+      <article class="why-card reveal">
+        <h3>Transparent Approach</h3>
+        <p>
+          Clear deliverables, honest reporting and
+          no guaranteed AI rankings or citations.
+        </p>
+      </article>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- FAQ -->
+
+<section class="section faq" id="faq">
+
+  <div class="container">
+
+    <div class="section-heading reveal">
+      <div class="eyebrow">FREQUENTLY ASKED QUESTIONS</div>
+
+      <h2>
+        Everything You Need to Know About
+        <span class="gradient-text">GEO</span>
+      </h2>
+    </div>
+
+    <div class="faq-list">
+
+      <div class="faq-item">
+        <button class="faq-question" aria-expanded="false">
+          <span>What is Generative Engine Optimization?</span>
+          <span>+</span>
+        </button>
+
+        <div class="faq-answer">
+          Generative Engine Optimization (GEO) is the practice
+          of improving how business information and content
+          can be understood, discovered and potentially
+          referenced by AI-powered search and answer systems.
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question" aria-expanded="false">
+          <span>How is GEO different from traditional SEO?</span>
+          <span>+</span>
+        </button>
+
+        <div class="faq-answer">
+          Traditional SEO primarily focuses on visibility in
+          search engine results. GEO focuses on discoverability
+          and potential representation within AI-generated answers.
+          Both disciplines share important technical and content foundations.
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question" aria-expanded="false">
+          <span>Which AI platforms do you focus on?</span>
+          <span>+</span>
+        </button>
+
+        <div class="faq-answer">
+          Our focus includes ChatGPT, Perplexity, Google Gemini,
+          Claude and Microsoft Copilot, subject to each platform's
+          capabilities and available visibility data.
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question" aria-expanded="false">
+          <span>Can you guarantee that my brand will appear in ChatGPT?</span>
+          <span>+</span>
+        </button>
+
+        <div class="faq-answer">
+          No. AI platforms independently decide which sources
+          and brands appear in their responses. GEO can improve
+          relevant discoverability signals, but no agency can
+          guarantee citations, mentions or rankings.
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question" aria-expanded="false">
+          <span>How long does GEO take?</span>
+          <span>+</span>
+        </button>
+
+        <div class="faq-answer">
+          Timelines vary based on website condition, industry,
+          competition, existing brand authority and platform behavior.
+          GEO is an ongoing process rather than a fixed-duration ranking service.
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question" aria-expanded="false">
+          <span>Who can benefit from GEO services?</span>
+          <span>+</span>
+        </button>
+
+        <div class="faq-answer">
+          Businesses, professional service providers, SaaS companies,
+          hospitality brands, ecommerce businesses and other
+          organizations can explore GEO based on their audience
+          and AI search discovery opportunities.
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+
 </section>
 
 <!-- CONTACT -->
 
-<section id="contact">
-<div class="wrap">
+<section class="section" id="contact">
 
-<div class="contactbox">
+  <div class="container">
 
-<div>
-<div class="kicker">Let's Connect</div>
+    <div class="contact-box reveal">
 
-<h2>
-Ready to Improve Your AI Search Visibility?
-</h2>
+      <div class="eyebrow">LET'S WORK TOGETHER</div>
 
-<p class="section-desc">
-Tell us about your brand, website and GEO goals.
-</p>
-</div>
+      <h2>
+        Ready to Improve Your
+        <span class="gradient-text">AI Search Visibility?</span>
+      </h2>
 
-<div class="contact-actions">
+      <p>
+        Tell us about your business and your goals.
+        Let's explore how Generative Engine Optimization
+        can support your brand's online discoverability.
+      </p>
 
-<a class="btn whatsapp" id="whatsappLink" href="#contact">
-WhatsApp ↗
-</a>
+      <!-- Replace the email address below with your real business email -->
 
-<a class="btn telegram" id="telegramLink" href="#contact">
-Telegram ↗
-</a>
+      <a
+        href="mailto:YOUR_EMAIL@example.com?subject=GEO%20Service%20Inquiry"
+        class="btn btn-primary">
+        Discuss Your Project ↗
+      </a>
 
-<a class="btn btn-outline" id="emailLink" href="#contact">
-Email ↗
-</a>
+    </div>
 
-</div>
-</div>
-</div>
+  </div>
+
 </section>
 
 </main>
@@ -1112,63 +1320,112 @@ Email ↗
 <!-- FOOTER -->
 
 <footer>
-<div class="wrap foot">
-<span>© <span id="year"></span> Nexora Digital. All rights reserved.</span>
-<span>Generative Engine Optimization Agency</span>
-<a href="#home">Back to Top ↑</a>
-</div>
+
+  <div class="container">
+
+    <div class="footer-top">
+
+      <div>
+        <a href="#home" class="logo">GEO<span>craft</span></a>
+
+        <p class="footer-description">
+          Helping businesses improve their discoverability
+          across the evolving world of AI-powered search.
+        </p>
+      </div>
+
+      <div class="footer-links">
+        <a href="#home">Home</a>
+        <a href="#services">Services</a>
+        <a href="#about">About</a>
+        <a href="#process">Process</a>
+        <a href="#contact">Contact</a>
+        <a href="privacy.html">Privacy Policy</a>
+      </div>
+
+    </div>
+
+    <div class="copyright">
+      © <span id="year"></span> GEOcraft. All rights reserved.
+    </div>
+
+  </div>
+
 </footer>
-
-<!-- FLOATING CONTACT BUTTONS -->
-
-<div class="float-contact">
-
-<a class="float-wa" id="floatingWhatsApp"
-href="#contact" aria-label="WhatsApp">W</a>
-
-<a class="float-tg" id="floatingTelegram"
-href="#contact" aria-label="Telegram">➤</a>
-
-</div>
 
 <script>
 
-// CONTACT DETAILS
-// Add your contact details later.
+  // Mobile navigation
 
-const WHATSAPP_NUMBER = "";
-const TELEGRAM_USERNAME = "";
-const CONTACT_EMAIL = "";
+  const menuBtn = document.getElementById("menuBtn");
+  const navLinks = document.getElementById("navLinks");
 
-// FOOTER YEAR
-document.getElementById("year").textContent =
-new Date().getFullYear();
+  menuBtn.addEventListener("click", () => {
+    const isOpen = navLinks.classList.toggle("active");
+    menuBtn.setAttribute("aria-expanded", String(isOpen));
+    menuBtn.textContent = isOpen ? "×" : "☰";
+  });
 
-// WHATSAPP
-if(WHATSAPP_NUMBER.trim()){
-const wa = "https://wa.me/" +
-WHATSAPP_NUMBER.replace(/\D/g,"");
+  document.querySelectorAll(".nav-links a").forEach(link => {
+    link.addEventListener("click", () => {
+      navLinks.classList.remove("active");
+      menuBtn.setAttribute("aria-expanded", "false");
+      menuBtn.textContent = "☰";
+    });
+  });
 
-["whatsappLink","floatingWhatsApp"].forEach(id=>{
-document.getElementById(id).href = wa;
-});
-}
+  // FAQ accordion
 
-// TELEGRAM
-if(TELEGRAM_USERNAME.trim()){
-const tg = "https://t.me/" +
-TELEGRAM_USERNAME.replace(/^@/,"");
+  document.querySelectorAll(".faq-question").forEach(button => {
 
-["telegramLink","floatingTelegram"].forEach(id=>{
-document.getElementById(id).href = tg;
-});
-}
+    button.addEventListener("click", () => {
 
-// EMAIL
-if(CONTACT_EMAIL.trim()){
-document.getElementById("emailLink").href =
-"mailto:" + CONTACT_EMAIL;
-}
+      const item = button.parentElement;
+      const isActive = item.classList.contains("active");
+
+      document.querySelectorAll(".faq-item").forEach(faq => {
+        faq.classList.remove("active");
+        faq.querySelector(".faq-question")
+          .setAttribute("aria-expanded", "false");
+        faq.querySelector(".faq-question span:last-child")
+          .textContent = "+";
+      });
+
+      if (!isActive) {
+        item.classList.add("active");
+        button.setAttribute("aria-expanded", "true");
+        button.querySelector("span:last-child").textContent = "−";
+      }
+
+    });
+
+  });
+
+  // Scroll reveal
+
+  const observer = new IntersectionObserver(entries => {
+
+    entries.forEach(entry => {
+
+      if (entry.isIntersecting) {
+        entry.target.classList.add("show");
+        observer.unobserve(entry.target);
+      }
+
+    });
+
+  }, {
+    threshold: 0.12
+  });
+
+  document.querySelectorAll(".reveal").forEach(element => {
+    observer.observe(element);
+  });
+
+  // Dynamic copyright year
+
+  document.getElementById("year").textContent =
+    new Date().getFullYear();
 
 </script>
 
