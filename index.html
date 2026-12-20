@@ -151,11 +151,45 @@ nav{
   justify-content:space-between;
 }
 
-.brand-logo img{
-  width:170px;
-  height:55px;
-  object-fit:contain;
+.brand-logo{
+  display:inline-flex;
+  flex-direction:column;
+  align-items:flex-start;
+  justify-content:center;
+  gap:2px;
+  text-decoration:none;
+  line-height:1;
+  white-space:nowrap;
+  flex-shrink:0;
+}
+
+.brand-wordmark{
   display:block;
+  font-family:Arial,Helvetica,sans-serif;
+  font-size:27px;
+  font-weight:800;
+  letter-spacing:-1.4px;
+  line-height:1.05;
+}
+
+.brand-geo{color:#f5f7ff}
+.brand-craft{color:#42d9ed}
+
+.brand-tagline{
+  display:block;
+  max-width:100%;
+  color:#aab7ce;
+  font-size:7px;
+  font-weight:600;
+  letter-spacing:.55px;
+  line-height:1.25;
+  white-space:nowrap;
+}
+
+@media(max-width:600px){
+  nav{height:76px}
+  .brand-wordmark{font-size:25px}
+  .brand-tagline{font-size:6.5px;letter-spacing:.35px}
 }
 
 .nav-links{
