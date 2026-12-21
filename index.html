@@ -539,6 +539,64 @@ nav{
 
 .service-card p{color:var(--muted);font-size:13px}
 
+/* Founder Section */
+
+.founder-section {
+  padding: 85px 0;
+  background: linear-gradient(145deg, #0c1427, #111c32);
+  border-top: 1px solid rgba(255,255,255,.08);
+  border-bottom: 1px solid rgba(255,255,255,.08);
+}
+
+.founder-card {
+  max-width: 850px;
+  margin: auto;
+  padding: 42px;
+  border: 1px solid rgba(91,140,255,.25);
+  border-radius: 18px;
+  background: rgba(255,255,255,.025);
+}
+
+.founder-card h2 {
+  font-family: "Space Grotesk", sans-serif;
+  font-size: 14px;
+  color: #42d9ed;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  margin-bottom: 12px;
+}
+
+.founder-card h3 {
+  font-family: "Space Grotesk", sans-serif;
+  font-size: clamp(28px, 5vw, 40px);
+  margin-bottom: 16px;
+}
+
+.founder-card p {
+  color: #a4b0c7;
+  font-size: 15px;
+  margin-bottom: 24px;
+}
+
+.founder-link {
+  display: inline-block;
+  padding: 12px 20px;
+  border-radius: 8px;
+  background: linear-gradient(110deg,#58a0ff,#8c76ff,#45d8e8);
+  color: #071020;
+  font-weight: 700;
+}
+
+@media(max-width:650px) {
+  .founder-section {
+    padding: 60px 0;
+  }
+
+  .founder-card {
+    padding: 25px 20px;
+  }
+}
+
 /* About */
 
 .about-grid{
@@ -895,25 +953,6 @@ footer{
 <main>
 
   
-<!-- FOUNDER SECTION -->
-<section id="founder" class="founder-section">
-  <div class="container">
-    <h2>Founder of GEOcraft</h2>
-    <h3>A S M SAZIB</h3>
-    <p>
-      GEOcraft was founded by A S M SAZIB,
-      who serves as its Founder &amp; CEO.
-      His professional focus includes Generative
-      Engine Optimization (GEO), Technical GEO,
-      Entity Optimization, AI Content Optimization,
-      and AI Search Visibility.
-    </p>
-    <a href="https://geocraft.store/about-sazib.html">
-      Read the Founder Profile
-    </a>
-  </div>
-</section>
-<!-- END FOUNDER SECTION -->
 
 
 <!-- HERO -->
@@ -966,6 +1005,29 @@ footer{
 
   </div>
 </section>
+
+<!-- FOUNDER SECTION -->
+<section class="founder-section" id="founder">
+  <div class="container">
+    <div class="founder-card">
+      <h2>Founder of GEOcraft</h2>
+      <h3>A S M SAZIB</h3>
+      <p>
+        A S M SAZIB is the Founder &amp; CEO of GEOcraft,
+        an independent Generative Engine Optimization (GEO)
+        agency based in Bangladesh and serving businesses worldwide.
+        His professional focus includes Generative Engine Optimization,
+        Technical GEO, Entity Optimization, AI Content Optimization,
+        and AI Search Visibility.
+      </p>
+      <a class="founder-link"
+         href="https://geocraft.store/about-sazib.html">
+        Read the Founder Profile ↗
+      </a>
+    </div>
+  </div>
+</section>
+<!-- END FOUNDER SECTION -->
 
 <!-- AI PLATFORMS -->
 
