@@ -7,23 +7,23 @@
 
   <title>A S M SAZIB | Founder & CEO of GEOcraft</title>
 
-  <meta name="description" content="Meet A S M SAZIB, Founder and CEO of GEOcraft. Explore his professional focus on Generative Engine Optimization, technical GEO, entity optimization and AI search visibility.">
-
+  <meta name="description" content="Official professional profile of A S M SAZIB, Founder and CEO of GEOcraft, focused on Generative Engine Optimization and AI search visibility.">
   <meta name="author" content="A S M SAZIB">
   <meta name="robots" content="index, follow">
+
   <link rel="canonical" href="https://geocraft.store/about-sazib.html">
 
   <meta property="og:type" content="profile">
-  <meta property="og:title" content="A S M SAZIB | Founder & CEO of GEOcraft">
-  <meta property="og:description" content="Official professional profile of A S M SAZIB, Founder & CEO of GEOcraft.">
+  <meta property="og:title" content="A S M SAZIB | Founder of GEOcraft">
+  <meta property="og:description" content="Meet A S M SAZIB, Founder & CEO of GEOcraft.">
   <meta property="og:url" content="https://geocraft.store/about-sazib.html">
-  <meta property="og:image" content="https://geocraft.store/images/sazib-profile.png">
-  <meta property="og:image:alt" content="Professional portrait of A S M SAZIB">
+  <meta property="og:image" content="https://geocraft.store/sazib-profile.png">
+  <meta property="og:image:alt" content="Professional profile portrait of A S M SAZIB">
 
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="A S M SAZIB | Founder of GEOcraft">
-  <meta name="twitter:description" content="Professional profile of A S M SAZIB.">
-  <meta name="twitter:image" content="https://geocraft.store/images/sazib-profile.png">
+  <meta name="twitter:description" content="Official professional profile of A S M SAZIB.">
+  <meta name="twitter:image" content="https://geocraft.store/sazib-profile.png">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -36,7 +36,7 @@
     "@id": "https://geocraft.store/about-sazib.html#person",
     "name": "A S M SAZIB",
     "url": "https://geocraft.store/about-sazib.html",
-    "image": "https://geocraft.store/images/sazib-profile.png",
+    "image": "https://geocraft.store/sazib-profile.png",
     "jobTitle": "Founder & CEO",
     "description": "A S M SAZIB is the founder of GEOcraft, an independent agency focused on Generative Engine Optimization. His current professional focus is learning and applying technical GEO, entity optimization and AI content optimization.",
     "worksFor": {
@@ -68,13 +68,13 @@
   <style>
     :root {
       --bg: #080d19;
-      --panel: #101a2d;
-      --panel-light: #14213a;
+      --panel: #111c30;
+      --panel2: #162440;
       --gold: #d9ad57;
-      --gold-light: #f4d99a;
-      --text: #f4f6fb;
-      --muted: #aab6ca;
-      --line: rgba(217,173,87,.22);
+      --gold-light: #f5dda5;
+      --text: #f5f6fa;
+      --muted: #aab7cc;
+      --line: rgba(217,173,87,.25);
     }
 
     * {
@@ -89,7 +89,7 @@
 
     body {
       background:
-        radial-gradient(circle at 50% 0%, #182747 0, transparent 38%),
+        radial-gradient(ellipse at top, #192b4b 0%, transparent 48%),
         var(--bg);
       color: var(--text);
       font-family: "DM Sans", Arial, sans-serif;
@@ -107,23 +107,23 @@
     }
 
     header {
+      background: rgba(8,13,25,.9);
       border-bottom: 1px solid var(--line);
-      background: rgba(8,13,25,.88);
-      backdrop-filter: blur(12px);
+      position: relative;
+      z-index: 2;
     }
 
     .nav {
-      min-height: 76px;
+      min-height: 75px;
       display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: 20px;
+      gap: 15px;
     }
 
     .brand {
-      font-size: 22px;
+      font-size: 23px;
       font-weight: 800;
-      letter-spacing: -.7px;
     }
 
     .brand span {
@@ -132,68 +132,86 @@
 
     .nav-label {
       color: var(--muted);
-      font-size: 13px;
+      font-size: 12px;
+      letter-spacing: 1px;
     }
 
+    /* HERO */
+
     .hero {
-      padding: 85px 0 75px;
+      padding: 75px 0 85px;
       display: grid;
       grid-template-columns: 1fr 1.15fr;
       align-items: center;
       gap: 65px;
     }
 
-    .photo-wrap {
-      position: relative;
-      max-width: 410px;
-      width: 100%;
-      margin: auto;
+    .photo-column {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .photo-frame {
+      width: min(370px, 100%);
+      aspect-ratio: 1 / 1;
       padding: 8px;
-      border: 1px solid var(--gold);
-      border-radius: 28px;
-      background: linear-gradient(145deg, #f4d99a, #73501e, #d9ad57);
-      box-shadow: 0 25px 80px rgba(0,0,0,.45);
+      border-radius: 50%;
+      background: linear-gradient(
+        135deg,
+        #f8e2a9,
+        #a8752d,
+        #f5d28a,
+        #80551e
+      );
+      box-shadow:
+        0 0 0 7px rgba(217,173,87,.08),
+        0 20px 65px rgba(0,0,0,.5),
+        0 0 40px rgba(217,173,87,.16);
+      position: relative;
     }
 
     .profile-photo {
-      display: block;
       width: 100%;
-      aspect-ratio: 1 / 1.08;
+      height: 100%;
+      display: block;
       object-fit: cover;
       object-position: center 25%;
-      border-radius: 21px;
+      border-radius: 50%;
+      border: 3px solid #10192b;
       background: var(--panel);
     }
 
-    .photo-caption {
+    .photo-badge {
       position: absolute;
-      bottom: 18px;
-      left: 18px;
-      right: 18px;
-      padding: 12px;
-      border-radius: 13px;
-      background: rgba(8,13,25,.88);
-      border: 1px solid var(--line);
-      text-align: center;
+      bottom: 12px;
+      left: 50%;
+      transform: translateX(-50%);
+      background: #101827;
+      border: 1px solid var(--gold);
       color: var(--gold-light);
-      font-size: 12px;
-      letter-spacing: 1px;
-      font-weight: 700;
+      padding: 8px 18px;
+      border-radius: 30px;
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 1.2px;
+      white-space: nowrap;
+      box-shadow: 0 5px 20px rgba(0,0,0,.4);
     }
 
     .eyebrow {
       color: var(--gold);
       font-size: 12px;
-      font-weight: 700;
+      font-weight: 800;
       letter-spacing: 3px;
       text-transform: uppercase;
-      margin-bottom: 18px;
+      margin-bottom: 15px;
     }
 
     h1 {
       font-family: "Playfair Display", Georgia, serif;
       font-size: clamp(39px, 6vw, 65px);
-      line-height: 1.13;
+      line-height: 1.15;
       margin-bottom: 15px;
     }
 
@@ -202,9 +220,9 @@
     }
 
     .role {
-      font-size: 19px;
       color: var(--muted);
-      margin-bottom: 22px;
+      font-size: 19px;
+      margin-bottom: 20px;
     }
 
     .role strong {
@@ -212,84 +230,93 @@
     }
 
     .intro {
-      color: #c0cada;
+      max-width: 570px;
+      color: #c2ccdc;
       font-size: 16px;
-      max-width: 590px;
     }
 
-    .hero-actions {
+    .actions {
       display: flex;
       flex-wrap: wrap;
       gap: 13px;
-      margin-top: 30px;
+      margin-top: 28px;
     }
 
     .btn {
       display: inline-block;
       padding: 12px 21px;
       border-radius: 9px;
-      font-weight: 700;
       font-size: 14px;
-      transition: .25s ease;
+      font-weight: 700;
+      transition: .25s;
     }
 
     .btn-primary {
-      background: linear-gradient(135deg, #f1d18d, #bd8a36);
-      color: #101521;
+      color: #111827;
+      background: linear-gradient(135deg,#f5dda5,#c18d3d);
     }
 
     .btn-outline {
-      border: 1px solid var(--gold);
       color: var(--gold-light);
+      border: 1px solid var(--gold);
     }
 
     .btn:hover {
       transform: translateY(-3px);
     }
 
+    /* SECTIONS */
+
     .section {
       padding: 65px 0;
       border-top: 1px solid rgba(255,255,255,.07);
     }
 
-    .section-heading {
-      margin-bottom: 28px;
-    }
-
-    .section-heading .eyebrow {
+    .section-label {
+      color: var(--gold);
+      font-size: 12px;
+      font-weight: 800;
+      letter-spacing: 3px;
+      text-transform: uppercase;
       margin-bottom: 8px;
     }
 
     h2 {
       font-family: "Playfair Display", Georgia, serif;
-      font-size: clamp(28px, 4vw, 39px);
-      line-height: 1.25;
+      font-size: clamp(29px, 4vw, 40px);
+      line-height: 1.3;
     }
 
     .section-text {
+      max-width: 850px;
       color: var(--muted);
-      max-width: 800px;
-      margin-top: 15px;
+      margin-top: 17px;
     }
 
     .focus-grid {
       display: grid;
       grid-template-columns: repeat(3, 1fr);
       gap: 17px;
-      margin-top: 28px;
+      margin-top: 30px;
     }
 
     .focus-card {
-      padding: 25px;
-      background: linear-gradient(145deg, var(--panel-light), var(--panel));
+      background: linear-gradient(145deg,var(--panel2),var(--panel));
       border: 1px solid var(--line);
+      padding: 24px;
       border-radius: 15px;
+      transition: .25s;
     }
 
-    .focus-card .number {
+    .focus-card:hover {
+      transform: translateY(-4px);
+      border-color: var(--gold);
+    }
+
+    .focus-number {
       color: var(--gold);
-      font-size: 13px;
       font-weight: 800;
+      font-size: 13px;
       letter-spacing: 2px;
     }
 
@@ -303,32 +330,36 @@
       font-size: 14px;
     }
 
+    /* GEOCRAFT */
+
     .organization {
-      padding: 34px;
-      border: 1px solid var(--line);
-      background: linear-gradient(120deg, #152440, #101827);
-      border-radius: 18px;
       display: flex;
-      justify-content: space-between;
       align-items: center;
+      justify-content: space-between;
       gap: 25px;
+      padding: 34px;
+      border-radius: 18px;
+      border: 1px solid var(--line);
+      background: linear-gradient(120deg,#172747,#101827);
+      margin-top: 25px;
     }
 
     .organization h3 {
+      font-size: 27px;
       color: var(--gold-light);
-      font-size: 26px;
-      margin-bottom: 5px;
-    }
-
-    .organization p {
-      color: var(--muted);
     }
 
     .tagline {
-      color: var(--gold) !important;
+      color: var(--gold);
       font-weight: 700;
-      margin-bottom: 10px;
+      margin: 5px 0 10px;
     }
+
+    .organization p:not(.tagline) {
+      color: var(--muted);
+    }
+
+    /* SOCIAL */
 
     .social-links {
       display: flex;
@@ -338,7 +369,7 @@
     }
 
     .social-links a {
-      padding: 11px 17px;
+      padding: 11px 18px;
       border: 1px solid var(--line);
       border-radius: 9px;
       color: var(--gold-light);
@@ -347,15 +378,16 @@
     }
 
     .social-links a:hover {
-      background: var(--panel-light);
+      background: var(--panel2);
       border-color: var(--gold);
     }
 
     .location-card {
       padding: 24px;
-      background: var(--panel);
-      border: 1px solid var(--line);
+      margin-top: 20px;
       border-radius: 14px;
+      border: 1px solid var(--line);
+      background: var(--panel);
       color: var(--muted);
     }
 
@@ -380,24 +412,24 @@
     @media (max-width: 760px) {
       .hero {
         grid-template-columns: 1fr;
-        gap: 38px;
-        padding: 55px 0;
+        gap: 42px;
+        padding: 55px 0 65px;
       }
 
-      .photo-wrap {
-        max-width: 330px;
+      .photo-frame {
+        width: min(290px, 80vw);
       }
 
       .hero-content {
         text-align: center;
       }
 
-      .intro {
-        margin: auto;
+      .actions {
+        justify-content: center;
       }
 
-      .hero-actions {
-        justify-content: center;
+      .intro {
+        margin: auto;
       }
 
       .focus-grid {
@@ -414,7 +446,8 @@
       }
 
       .nav-label {
-        font-size: 11px;
+        font-size: 10px;
+        letter-spacing: .5px;
       }
     }
   </style>
@@ -433,26 +466,40 @@
 
 <main>
 
+  <!-- PROFILE HERO -->
+
   <section class="container hero">
 
-    <div class="photo-wrap">
-      <img
-        class="profile-photo"
-        src="/images/sazib-profile.png"
-        alt="A S M SAZIB, Founder and CEO of GEOcraft"
-        width="600"
-        height="650"
-        fetchpriority="high"
-      >
-      <div class="photo-caption">
-        FOUNDER & CEO · GEOCRAFT
+    <div class="photo-column">
+
+      <div class="photo-frame">
+
+        <img
+          class="profile-photo"
+          src="https://geocraft.store/sazib-profile.png"
+          alt="A S M SAZIB - Founder and CEO of GEOcraft"
+          width="600"
+          height="600"
+          fetchpriority="high"
+        >
+
+        <div class="photo-badge">
+          FOUNDER & CEO · GEOCRAFT
+        </div>
+
       </div>
+
     </div>
 
     <div class="hero-content">
-      <div class="eyebrow">Founder · GEOcraft</div>
 
-      <h1>A S M <span>SAZIB</span></h1>
+      <div class="eyebrow">
+        Official Professional Profile
+      </div>
+
+      <h1>
+        A S M <span>SAZIB</span>
+      </h1>
 
       <div class="role">
         Founder & CEO of <strong>GEOcraft</strong>
@@ -465,7 +512,8 @@
         visibility.
       </p>
 
-      <div class="hero-actions">
+      <div class="actions">
+
         <a class="btn btn-primary"
            href="https://geocraft.store/">
           Explore GEOcraft
@@ -477,18 +525,20 @@
            rel="noopener noreferrer">
           LinkedIn Profile
         </a>
+
       </div>
+
     </div>
 
   </section>
 
+  <!-- ABOUT -->
+
   <section class="section">
     <div class="container">
 
-      <div class="section-heading">
-        <div class="eyebrow">Introduction</div>
-        <h2>Who Is A S M SAZIB?</h2>
-      </div>
+      <div class="section-label">Introduction</div>
+      <h2>Who Is A S M SAZIB?</h2>
 
       <p class="section-text">
         A S M SAZIB is the founder of GEOcraft, an
@@ -499,32 +549,32 @@
       </p>
 
       <p class="section-text">
-        He is interested in helping businesses understand
-        how their brands, websites and digital content can
-        become more discoverable across AI-powered search
-        and answer platforms.
+        His learning and professional interests include
+        helping businesses understand how their brands,
+        websites and content can become more discoverable
+        across AI-powered search and answer platforms.
       </p>
 
     </div>
   </section>
 
+  <!-- PROFESSIONAL FOCUS -->
+
   <section class="section">
     <div class="container">
 
-      <div class="section-heading">
-        <div class="eyebrow">Areas of Interest</div>
-        <h2>Professional Focus</h2>
-      </div>
+      <div class="section-label">Areas of Interest</div>
+      <h2>Professional Focus</h2>
 
       <p class="section-text">
-        His learning and professional interests include
-        the following areas of Generative Engine Optimization.
+        His current learning and professional interests
+        include the following areas.
       </p>
 
       <div class="focus-grid">
 
         <article class="focus-card">
-          <div class="number">01</div>
+          <div class="focus-number">01</div>
           <h3>Generative Engine Optimization</h3>
           <p>
             Understanding how brands and information
@@ -533,7 +583,7 @@
         </article>
 
         <article class="focus-card">
-          <div class="number">02</div>
+          <div class="focus-number">02</div>
           <h3>Technical GEO</h3>
           <p>
             Exploring technical website foundations
@@ -542,7 +592,7 @@
         </article>
 
         <article class="focus-card">
-          <div class="number">03</div>
+          <div class="focus-number">03</div>
           <h3>Entity Optimization</h3>
           <p>
             Building clear and consistent information
@@ -551,7 +601,7 @@
         </article>
 
         <article class="focus-card">
-          <div class="number">04</div>
+          <div class="focus-number">04</div>
           <h3>AI Content Optimization</h3>
           <p>
             Structuring useful and understandable content
@@ -560,7 +610,7 @@
         </article>
 
         <article class="focus-card">
-          <div class="number">05</div>
+          <div class="focus-number">05</div>
           <h3>AI Search Visibility</h3>
           <p>
             Exploring how businesses can improve their
@@ -569,11 +619,11 @@
         </article>
 
         <article class="focus-card">
-          <div class="number">06</div>
+          <div class="focus-number">06</div>
           <h3>Digital Brand Identity</h3>
           <p>
-            Developing consistent and accessible brand
-            information across digital platforms.
+            Developing consistent brand information
+            across digital platforms.
           </p>
         </article>
 
@@ -581,20 +631,23 @@
     </div>
   </section>
 
+  <!-- ORGANIZATION -->
+
   <section class="section">
     <div class="container">
 
-      <div class="section-heading">
-        <div class="eyebrow">Organization</div>
-        <h2>Founder of GEOcraft</h2>
-      </div>
+      <div class="section-label">Organization</div>
+      <h2>Founder of GEOcraft</h2>
 
       <div class="organization">
+
         <div>
           <h3>GEOcraft</h3>
+
           <p class="tagline">
             Build Visibility. Earn AI Recognition.
           </p>
+
           <p>
             GEOcraft focuses on Generative Engine
             Optimization services for businesses worldwide.
@@ -605,18 +658,19 @@
            href="https://geocraft.store/">
           Visit Official Website
         </a>
+
       </div>
 
     </div>
   </section>
 
+  <!-- SOCIAL PROFILES -->
+
   <section class="section">
     <div class="container">
 
-      <div class="section-heading">
-        <div class="eyebrow">Connect</div>
-        <h2>Professional Profiles</h2>
-      </div>
+      <div class="section-label">Connect</div>
+      <h2>Professional Profiles</h2>
 
       <p class="section-text">
         Explore the following public profiles and
@@ -650,17 +704,17 @@
     </div>
   </section>
 
+  <!-- LOCATION -->
+
   <section class="section">
     <div class="container">
 
-      <div class="section-heading">
-        <div class="eyebrow">Location</div>
-        <h2>Based in Bangladesh</h2>
-      </div>
+      <div class="section-label">Location</div>
+      <h2>Based in Bangladesh</h2>
 
       <div class="location-card">
-        Dhaka, Bangladesh · Working towards a worldwide
-        GEO-focused digital market.
+        Dhaka, Bangladesh · GEO-focused digital market
+        with a worldwide target audience.
       </div>
 
     </div>
@@ -670,7 +724,10 @@
 
 <footer>
   <div class="container footer-inner">
-    <p>© 2026 A S M SAZIB. All rights reserved.</p>
+
+    <p>
+      © 2026 A S M SAZIB. All rights reserved.
+    </p>
 
     <p>
       <a href="https://geocraft.store/">GEOcraft</a>
@@ -679,6 +736,7 @@
       &nbsp; | &nbsp;
       <a href="/terms.html">Terms of Service</a>
     </p>
+
   </div>
 </footer>
 
